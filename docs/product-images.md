@@ -14,7 +14,7 @@ Brand-only / homepage-only links (`https://www.cupal.com.hk/`, The Club `/brand/
 | strength-muscle | Watsons HK PDP BP_203520 (WTCHK-203520-front.jpg; 2026-10-24) |
 | angong | Watsons HK / PNS medias WTCHK-816782-front.jpg (2026-10-24) |
 | cordyceps-king | The Club product |
-| ganoderma-king | User-provided pack photos 2026-11-30 (box front + bottle; cropped from monitor screenshot, EXIF-oriented) |
+| ganoderma-king | Cropped box-front panel from user-provided new-pack print artwork 2026-11-30 evening (Made in Canada). Temporary until a real new-pack photo is supplied. |
 | propolis | The Club product |
 | bilberry | The Club product |
 | child-brain | The Club product |
@@ -73,4 +73,4 @@ Replaced badge/wrong crops with Watsons `medias.watsons.com.hk/publishing/WTCHK-
 
 ## 古寶靈芝皇 pack photos (2026-11-30)
 
-Replaced The Club pack shot with user-provided packaging photos taken 2026-11-30 (Galaxy S25 Ultra photos of a screen). Main image `assets/img/products/ganoderma-king.jpg` is a cropped box-front + bottle shot (screen bezel / browser chrome / player controls removed). Back (nutrition / barcode / sole agent) and side (claims / ingredients / usage / cautions) panels were used to transcribe guest copy only; the site has no multi-image gallery, so those crops were not added as extra product images.
+Main image `assets/img/products/ganoderma-king.jpg` is a cropped box-front panel from the user-provided new-pack print artwork (2026-11-30 evening), showing 古寶靈芝皇 and Made in Canada. Nutrition figures still come from the earlier physical box-back photo, because the new artwork has no nutrition table. The full die-line (crop marks / CMYK / multiple panels) is not used as the product image.

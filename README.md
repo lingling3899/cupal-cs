@@ -84,7 +84,7 @@ python3 -m http.server 8765
 Repo：`lingling3899/cupal-cs`  
 預期網址：`https://lingling3899.github.io/cupal-cs/`
 
-部署：`main` 分支根目錄作 Pages source。Cache bust：`?v=20261130a`
+部署：`main` 分支根目錄作 Pages source。Cache bust：`?v=20261130b`
 
 ## 已知缺口
 

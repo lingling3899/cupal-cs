@@ -829,7 +829,7 @@ window.CUPAL_PRODUCTS = [
       "天然蜂膠及蜂皇漿",
       "每粒重 550毫克"
     ],
-    "packCopy": "經美國高科技精製而成，揉合頂級優質靈芝、天然蜂膠及蜂皇漿之精華，並配方成分是黃金比例，發揮極佳的營養保健效果，更容易被人體充分吸收，有助提升養生，具防禦、美顏、調節免疫力、滋潤養顏及延緩衰老之功效。本產品的製造過程經嚴謹的品質監控，均完全符合美國 FDA cGMP 認證的要求，給予顧客絕對信心和最佳的產品優質保障。",
+    "packCopy": "經高科技精製而成，揉合頂級優質靈芝、天然蜂膠及蜂皇漿之精華，並配方成分是黃金比例，發揮極佳的營養保健效果，更容易被人體充分吸收，有助提升養生，具防禦、美顏、調節免疫力、滋潤養顏及延緩衰老之功效。本產品的製造過程經嚴謹的品質監控，均完全符合GMP認證的要求，給予顧客絕對信心和最佳的產品優質保障。",
     "claimsLead": "以下為產品包裝標示，並非醫療聲稱。",
     "claims": [
       "補肝益腎、補肺安神",
@@ -841,19 +841,19 @@ window.CUPAL_PRODUCTS = [
     ],
     "usage": "每日 1 次，每次 1-2 粒（以溫水送服）。空腹或飯前半小時服用效果更佳。",
     "cautions": "孕婦、嬰兒、12歲以下兒童及對蜂膠過敏人士服用前宜諮詢醫生意見。",
-    "storage": "放置於陰涼乾燥處。避免陽光直接照射。勿讓兒童自取。",
-    "origin": "美國製造 / Made in USA",
+    "storage": "放置於陰涼乾燥處。避免陽光直接照射，勿讓兒童自取。",
+    "origin": "加拿大製造 / Made in Canada",
     "nutrition": "每包裝 72 食用分量；食用分量：1 膠囊（550 毫克）。以下為每 100 克：\n能量：184 kcal／千卡（782 kJ／千焦）\n蛋白質：24 g／克（48%）\n總脂肪：0 g／克（0%）\n－飽和脂肪：0 g／克（0%）\n－反式脂肪：0 g／克\n碳水化合物：22 g／克（7%）\n－糖：0 g／克\n鈉：645 mg／毫克（27%）\n％為每 100 克之每日攝取量百分比（包裝註明根據 US NRV）。能量、反式脂肪及糖於包裝上未印出百分比。",
     "officialUrl": "https://shop.theclub.com.hk/cupal-ganoderma-72-s-cp052",
     "hktvSearchUrl": "https://www.hktvmall.com/hktv/zh/main/search?q=%E5%8F%A4%E5%AF%B6%E9%9D%88%E8%8A%9D%E7%9A%87",
     "ingredientSource": "packaging",
-    "staffNotes": "【寄賣規則】逢星期三及五 11:30am 前打單；3+1／5+2 以標準價計算；贈品價不高於購買品。\nSKU CP52／230313；標準價 $598。盒側碼印 CP52V6；EAN-13：4895125133919。\n【來源】客人面文案及主圖來自用戶 2026-11-30 提供嘅包裝圖（盒面+瓶、背面營養標籤、側面說明），按包裝原文轉寫，唔好加強或改寫得更強。\n「符合美國 FDA cGMP 認證的要求」只可按包裝原文講；唔好講成 FDA 批准藥品或治療聲稱。\n總代理：威發藥業有限公司 / Wai Fat Pharmaceutical Co., Ltd.；4/F, Block B, East Sun Industrial Centre, 16 Shing Yip Street, Kwun Tong, Kowloon, Hong Kong；電話：(852) 2787 0066；www.waifat.com.hk。\n包裝營養資料（每 100 克）能量一欄未印 % Daily Value，唔好自行補 9%。",
+    "staffNotes": "【寄賣規則】逢星期三及五 11:30am 前打單；3+1／5+2 以標準價計算；贈品價不高於購買品。\nSKU CP52／230313；標準價 $598。盒側碼印 CP52V6；EAN-13：4895125133919。\n【來源】客人面文案及主圖按用戶 2026-11-30 晚上提供嘅新包裝印刷稿轉寫（加拿大製造 / Made in Canada）。主圖為印刷稿盒面裁圖，等有新裝實拍可再換。舊裝（美國製造／符合美國 FDA cGMP 認證的要求）只作歷史紀錄，唔好再寫入客人面。\n「符合GMP認證的要求」只可按新包裝原文講；唔好講成 FDA 批准藥品或治療聲稱，亦唔好自行加回 FDA／cGMP。\n營養資料仍來自 2026-11-30 早上實物盒背面（新印刷稿沒有營養表），唔好自行補能量／糖／反式脂肪百分比。\n總代理：威發藥業有限公司 / Wai Fat Pharmaceutical Co., Ltd.；4/F, Block B, East Sun Industrial Centre, 16 Shing Yip Street, Kwun Tong, Kowloon, Hong Kong；電話：(852) 2787 0066；www.waifat.com.hk。",
     "faqs": [
       {
         "id": "about",
         "icon": "ℹ️",
         "label": "呢款係咩／有咩特點",
-        "answer": "古寶靈芝皇（蜂皇・蜂膠）72粒。CUPAL Health Royal Jelly & Propolis Ganoderma。美國製造 / Made in USA。\n經美國高科技精製而成，揉合頂級優質靈芝、天然蜂膠及蜂皇漿之精華，並配方成分是黃金比例，發揮極佳的營養保健效果，更容易被人體充分吸收，有助提升養生，具防禦、美顏、調節免疫力、滋潤養顏及延緩衰老之功效。本產品的製造過程經嚴謹的品質監控，均完全符合美國 FDA cGMP 認證的要求，給予顧客絕對信心和最佳的產品優質保障。\n以上為產品包裝說明原文。"
+        "answer": "古寶靈芝皇（蜂皇・蜂膠）72粒。CUPAL Health Royal Jelly & Propolis Ganoderma。加拿大製造 / Made in Canada。\n經高科技精製而成，揉合頂級優質靈芝、天然蜂膠及蜂皇漿之精華，並配方成分是黃金比例，發揮極佳的營養保健效果，更容易被人體充分吸收，有助提升養生，具防禦、美顏、調節免疫力、滋潤養顏及延緩衰老之功效。本產品的製造過程經嚴謹的品質監控，均完全符合GMP認證的要求，給予顧客絕對信心和最佳的產品優質保障。\n以上為產品包裝說明原文。"
       },
       {
         "id": "ingredients",
@@ -891,7 +891,7 @@ window.CUPAL_PRODUCTS = [
     "priceNote": "職員參考標準價見登入後備註；公開唔當現售網價宣傳。以門市／落貨價為準。",
     "whereToBuy": "屬非上架／寄賣／自行落貨——屈臣氏等架上未必有；可經職員落貨／專賣／HKTVmall／The Club／古寶官網（以實際渠道為準）。請致電或查當日庫存；唔寫假舖數。",
     "watsonsShelf": false,
-    "image": "assets/img/products/ganoderma-king.jpg?v=20261130a"
+    "image": "assets/img/products/ganoderma-king.jpg?v=20261130b"
   },
   {
     "id": "red-yeast",
