@@ -698,6 +698,10 @@
       (p.keyIngredients && p.keyIngredients.length
         ? '<p class="pc-meta">成份重點：' + escapeHtml(forGuest(p.keyIngredients.join("、"))) + "</p>"
         : "") +
+      (function () {
+        var origin = forGuest(extractOrigin(p));
+        return origin ? '<p class="pc-meta">產地：' + escapeHtml(origin) + "</p>" : "";
+      })() +
       (p.disclaimer
         ? '<p class="pc-meta" style="margin-top:6px">' + escapeHtml(forGuest(p.disclaimer)) + "</p>"
         : "") +
@@ -930,9 +934,11 @@
     }
 
     var claims = Array.isArray(p.claims) ? p.claims.filter(Boolean) : [];
+    var claimsLead = forGuest(String(p.claimsLead || "").trim());
     var efficacyHtml = "";
     if (claims.length) {
       efficacyHtml =
+        (claimsLead ? '<p class="fact-ing-summary">' + escapeHtml(claimsLead) + "</p>" : "") +
         "<ul class=\"fact-list\">" +
         claims
           .map(function (c) {
@@ -971,14 +977,21 @@
       ? nl2br(uniqNonEmpty(cautionParts).join("\n\n"))
       : "請以包裝標籤／說明書為準；孕婦、兒童、長期用藥或敏感人士使用前宜諮詢醫生／藥劑師。";
 
+    var packCopyText = forGuest(String(p.packCopy || "").trim());
+    var packCopyHtml = packCopyText ? nl2br(packCopyText) : "";
+    var nutritionText = forGuest(String(p.nutrition || "").trim());
+    var nutritionHtml = nutritionText ? nl2br(nutritionText) : "";
+
     return (
       '<div class="fact-sheet">' +
       '<p class="fact-sheet-title">【' +
       escapeHtml(p.nameZh) +
       "】產品說明</p>" +
       factBlock("成份", ingredientsHtml) +
+      (packCopyHtml ? factBlock("包裝說明", packCopyHtml) : "") +
       factBlock("功效", efficacyHtml) +
       factBlock("服用方法", usageHtml) +
+      (nutritionHtml ? factBlock("營養資料", nutritionHtml) : "") +
       factBlock("儲存", storageHtml) +
       factBlock("產地", originHtml) +
       factBlock("注意事項", cautionHtml) +
